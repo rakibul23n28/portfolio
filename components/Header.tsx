@@ -16,7 +16,7 @@ export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const [active, setActive] = useState("/");
   const [scrollProgress, setScrollProgress] = useState(0);
-  const [theme, setTheme] = useState<"light" | "dark">("dark");
+  const [theme, setTheme] = useState<"light" | "dark">("light");
 
   const activeIndex = useMemo(
     () => Math.max(0, navItems.findIndex((link) => link.href === active)),
@@ -28,6 +28,8 @@ export default function Header() {
     if (savedTheme === "light" || savedTheme === "dark") {
       setTheme(savedTheme);
       document.documentElement.dataset.theme = savedTheme;
+    } else {
+      document.documentElement.dataset.theme = "light";
     }
 
     const updateScrollState = () => {

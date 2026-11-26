@@ -21,7 +21,7 @@
     "image": "/projects/commune1.png",
     "category": "Community",
     "title": "This is Commune",
-    "description": "this is a react based developer friendly side.user's can create a profile for there blogs, post, merketplace.",
+    "description": "Commune is a full-stack community platform for discovering and joining groups built around shared interests. Members can publish posts and product listings, organize events, collaborate across communes, and connect through real-time group or direct chat. Community owners and moderators can manage memberships and requests, while ecommerce communes support product browsing, shopping carts, and order history. Built with a responsive React interface and a Node.js, Express, and MySQL backend, Commune brings community discussions, collaboration, and commerce together.",
     "date": "January 1, 2025",
     "readMoreUrl": "https://github.com/rakibul23n28/Commune",
     "languages": ["Express", "Node.js", "Socket.IO", "JavaScript", "EJS"]
@@ -84,7 +84,7 @@
     "image": "/projects/drops-world.jpeg",
     "category": "Journal",
     "title": "Drops",
-    "description": "A life-in-weeks journal where each box represents one week. Save notes, moods, intentions, chapters, and memories, explore a demo world map of public drops, or share a public life profile.",
+    "description": "Drops is a life-in-weeks journal where each box represents one week, helping you reflect on the time you've lived and the moments that matter. Build a life grid and add notes, moods, intentions, chapters, and memories to individual weeks. Explore public demo drops on a world map, filter the feed, and discover the lives behind each post. Share selected weeks through a public profile while keeping everything private by default, with controls for what appears and how dates are shown. Guest lives are saved in your browser.",
     "date": "October 21, 2026",
     "readMoreUrl": "https://github.com/rakibul23n28/A-life-one-week-at-a-time",
     "languages": ["Next.js", "React", "Tailwind CSS", "React Three Fiber", "Payload"]
@@ -106,5 +106,50 @@
     "date": "October 23, 2026",
     "readMoreUrl": "https://github.com/rakibul23n28/wander",
     "languages": ["React", "TypeScript", "Vite", "Tailwind CSS", "NestJS", "Prisma", "PostgreSQL", "Supabase"]
+  },
+  {
+    "image": "/projects/peertopeer.jpeg",
+    "category": "Peer-to-Peer",
+    "title": "Orbit — Peer-to-Peer Communication",
+    "description": "Orbit is a privacy-focused communication workspace for one-to-one conversations. It combines browser-encrypted messaging and real-time chat with peer-to-peer file transfers, encrypted shared-folder browsing, owner-served file previews and downloads, and WebRTC audio calls. The responsive interface includes people and download views, account and privacy controls, and five chat themes. Built with React and TypeScript, a NestJS API, PostgreSQL, and Prisma, the application uses the server for authenticated requests, persistence of encrypted message data, and connection signaling while browsers exchange file and call data directly when the network allows.",
+    "date": "November 1, 2026",
+    "readMoreUrl": "https://github.com/rakibul23n28/Peer-To-Peer-Communication/",
+    "languages": ["React", "TypeScript", "NestJS", "PostgreSQL", "Prisma", "WebRTC"]
+  },
+  {
+    "image": "/projects/dual-branch-architecture.png",
+    "category": "Deep Learning Research",
+    "title": "Underwater Image Restoration and Color Correction",
+    "description": "A research project exploring a dual-branch deep learning framework for restoring underwater images. One branch focuses on recovering scene structure and reducing haze-like scattering, while the other corrects color imbalance and blue-green casts; a fusion mechanism combines their outputs. The study covers experiments with UIEB and Challenging-60 datasets, comparisons against U-Net and other model variants, and qualitative and quantitative evaluation using PSNR, SSIM, UIQM, and UCIQE.",
+    "date": "September 13, 2026",
+    "readMoreUrl": "https://github.com/rakibul23n28/A-Dual-Branch-Deep-Learning-Framework-for-Underwater-Image-Restoration-and-Color-Correction",
+    "languages": ["Python", "Deep Learning", "Computer Vision"]
+  },
+  {
+    "image": "/projects/dev-exchange.png",
+    "category": "Developer Community",
+    "title": "Dev Exchange",
+    "description": "Dev Exchange is a full-stack developer knowledge and community platform with a retro terminal-inspired interface. Members can write and publish Markdown posts, save drafts, comment, vote, and build reputation. The platform also features searchable post feeds, user profiles and reviews, dashboard analytics, login session history, and per-user RSS feeds. Built with a React and Vite frontend and an Express, Prisma, and PostgreSQL backend, it supports local development with separate services and serverless deployment on Vercel.",
+    "date": "February 26, 2026",
+    "readMoreUrl": "https://github.com/rakibul23n28/dev-exchange",
+    "languages": ["React", "Vite", "TypeScript", "Express", "Prisma", "PostgreSQL"]
+  },
+  {
+    "image": "/projects/Diseases-Symptoms-With-NLP.png",
+    "category": "Machine Learning",
+    "title": "MedAssist — Medical Symptom Analysis with NLP",
+    "description": "MedAssist is an educational desktop application that extracts symptoms from plain-English descriptions and uses a Random Forest model to rank two possible conditions. Its NLP pipeline combines medical phrase matching, spaCy semantic similarity, fuzzy matching, spelling correction, and negation handling, then displays extracted symptoms, confidence scores, and symptom recommendations in a CustomTkinter interface. The notebook includes dataset evaluation and pipeline tests. Predictions are for demonstration only and are not a substitute for professional medical advice, diagnosis, or treatment.",
+    "date": "April 9, 2026",
+    "readMoreUrl": "https://github.com/rakibul23n28/Diseases-Symptoms-With-NLP",
+    "languages": ["Python", "spaCy", "scikit-learn", "CustomTkinter"]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=85",
+    "category": "Education",
+    "title": "vLearn — Visual Programming",
+    "description": "vLearn is a Java desktop learning application that makes programming concepts easier to explore through interactive visualizers. Learners can work through programming fundamentals, data structures such as linked lists, stacks, queues, trees, and graphs, and algorithms including sorting, breadth-first search, depth-first search, and Dijkstra's algorithm. The app also includes MySQL-backed account registration and login, plus a socket-based help request and private chat feature for connected learners. Built with Java 22, JavaFX, FXML, and Maven.",
+    "date": "February 17, 2024",
+    "readMoreUrl": "https://github.com/rakibul23n28/visual-programming",
+    "languages": ["Java 22", "JavaFX", "MySQL", "Maven"]
   }
 ]
